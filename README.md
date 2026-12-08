@@ -1,6 +1,6 @@
 # Neelisetty Venkata Sai Bharadwaj
 
-I'm a B.Tech Computer Science and Engineering (AI) student at Newton School of Technology. I build full-stack applications and explore machine learning through hands-on projects. My software engineering interests include data structures, object-oriented programming, and low-level design.
+I'm a B.Tech Computer Science and Engineering (AI) student at Ajeenkya DY Patil University. I build full-stack applications and explore machine learning through hands-on projects. My software engineering interests include data structures, object-oriented programming, and low-level design.
 
 [View my portfolio](https://bharadwajneelisetty-oss.github.io/)
 
