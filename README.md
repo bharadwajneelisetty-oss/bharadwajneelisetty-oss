@@ -1,6 +1,6 @@
 # Neelisetty Venkata Sai Bharadwaj
 
-I'm a B.Tech Computer Science and Engineering (AI) student at Newton School of Technology. I build web applications, practice data structures and algorithms in Java and Python, and enjoy working on software with a team.
+I'm a B.Tech Computer Science and Engineering (AI) student at Newton School of Technology. I build full-stack applications and explore machine learning through hands-on projects. My software engineering interests include data structures, object-oriented programming, and low-level design.
 
 [View my portfolio](https://bharadwajneelisetty-oss.github.io/)
 
@@ -14,6 +14,11 @@ I'm a B.Tech Computer Science and Engineering (AI) student at Newton School of T
 | [Catch the Ball](https://github.com/bharadwajneelisetty-oss/Catch-The-Ball-Game) | A browser game with randomly positioned targets and a live score. |
 | [Esports Club Website](https://github.com/bharadwajneelisetty-oss/Esports-Club-Website/tree/main/hackathonfolder) | A student-club site prototype for teams, events, merchandise, and membership. |
 
-## Tools I use
+## Technical skills
 
-Java, Python, JavaScript, HTML, CSS, and Git.
+- **Programming** — Java, Python, JavaScript, TypeScript, SQL
+- **Frontend & Mobile** — React, React Native, HTML, CSS
+- **Backend** — Node.js, Express.js, NestJS, FastAPI
+- **Databases** — PostgreSQL, MongoDB
+- **AI & ML** — Machine Learning, Pandas, NumPy, Scikit-learn, RAG
+- **Software Engineering** — Git, DSA, OOP, Low-Level Design (LLD), REST APIs
